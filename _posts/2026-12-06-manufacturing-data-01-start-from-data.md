@@ -15,6 +15,9 @@ tags: [제조데이터, 생산기술, KAMP, AIHub, 공개데이터, CRISP-DM, DS
 
 그래서 "무엇을 만들까"를 먼저 정하지 않았습니다. **데이터를 먼저 넓게 보고, 거기서 주제를 좁혀 가기로** 했습니다. 이 글은 그 첫 미팅(킥오프)과, 그 뒤 공개 제조 데이터를 찾으며 정리한 내용을 담았습니다.
 
+![왜 지금 시작하나]({{ '/assets/img/posts/manufacturing-data/kickoff-why-now.png' | relative_url }}){: w="800" }
+_킥오프에서 정리한 출발점: 배운 것은 많고 경험은 부족, 가능한 것과 한계를 모름, 수업과 병행해 바로 활용_
+
 ## 1. 상향식(데이터 주도) 접근
 
 보통 프로젝트는 "이 문제를 풀자"에서 시작합니다. 하지만 우리는 제조 현장의 문제를 직접 겪어 본 적이 없습니다. 머릿속으로 정한 주제는 막상 쓸 수 있는 데이터가 없어서 무너지기 쉽습니다.
@@ -27,6 +30,9 @@ tags: [제조데이터, 생산기술, KAMP, AIHub, 공개데이터, CRISP-DM, DS
 | ② 할 수 있는 것과 제한 파악 | 이 데이터로 무엇을 해 볼 수 있고, 무엇이 부족한지 |
 | ③ 누구의 어떤 문제인지 확인 | 현장에서 실제로 의미 있는 문제인지 |
 | ④ 주제 좁히기 | 위 내용을 바탕으로 주제를 정한다 |
+
+![데이터에서 출발해 주제를 좁히는 상향식 접근]({{ '/assets/img/posts/manufacturing-data/kickoff-bottom-up.png' | relative_url }}){: w="800" }
+_데이터를 넓게 보고 → 가능성과 제한을 파악하고 → 누구의 문제인지 확인한 뒤 주제를 좁힌다_
 
 ### 참고한 방법: DST (Data Science Trajectories)
 
@@ -42,6 +48,9 @@ tags: [제조데이터, 생산기술, KAMP, AIHub, 공개데이터, CRISP-DM, DS
 DST의 핵심은 이 순서가 프로젝트마다 달라도 된다는 점입니다. 정해진 폭포수가 아니라, 막히면 되돌아가는 것이 정상인 구조입니다.
 
 > 출처: Martínez-Plumed et al., "CRISP-DM Twenty Years Later: From Data Mining Processes to Data Science Trajectories", IEEE TKDE 33(8), 3048–3061, 2021
+
+![DST 기반 진행 순서]({{ '/assets/img/posts/manufacturing-data/kickoff-dst.png' | relative_url }}){: w="800" }
+_DST를 참고한 진행 순서. 막히면 다시 데이터 탐색으로 돌아간다_
 
 ## 2. 미팅 운영 규칙
 
