@@ -98,6 +98,7 @@ SMT2020은 다음 글에서 자세히 다룹니다.
 
 ## 참고 자료
 
+- [Plant Simulation용 공개 데이터셋 조사 (MD)]({{ '/assets/files/03_plant_sim_datasets.md' | relative_url }})
 - [4TU 생산 공정 로그](https://data.4tu.nl/articles/dataset/Production_Analysis_with_Process_Mining_Technology/12697997/1)
 - [SMT2020 다운로드 페이지](https://p2schedgen.fernuni-hagen.de/index.php/downloads/simulation)
 - 그 밖의 데이터셋은 본문 표의 링크를 참고하세요.

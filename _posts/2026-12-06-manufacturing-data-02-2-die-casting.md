@@ -138,6 +138,11 @@ AI 모델 없이 **사출 압력 하나로 불량의 절반 이상**을 거의 �
 
 ## 참고 자료
 
+- [제조 데이터 핵심 문제점 정리 (MD)]({{ '/assets/files/02_key_issues.md' | relative_url }})
+- [53번 판별 가능성 점검 (MD)]({{ '/assets/files/02_casting53_feasibility.md' | relative_url }})
+- [53번 프로젝트 계획서 (MD)]({{ '/assets/files/02_casting53_plan.md' | relative_url }})
+- [데이터 조사 발표 자료 (PPTX)]({{ '/assets/files/02_data_review_deck.pptx' | relative_url }})
+- [발표 대본 (MD)]({{ '/assets/files/02_data_review_script.md' | relative_url }})
 - [KAMP 주조 품질보증 데이터셋과 가이드북](https://www.kamp-ai.kr/aidataDetail?DATASET_SEQ=55)
 - [KAMP 주조 공정최적화 데이터셋과 가이드북](https://www.kamp-ai.kr/aidataDetail?DATASET_SEQ=53)
 
