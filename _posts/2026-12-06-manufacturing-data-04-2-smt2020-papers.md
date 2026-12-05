@@ -132,11 +132,6 @@ tags: [제조데이터, 생산기술, SMT2020, CQT, 디스패칭, 설비증설, 
 
 ## 참고 자료
 
-**직접 만든 자료**
-- [SMT2020 발표 자료 (PDF)]({{ '/assets/files/04_smt2020_slides.pdf' | relative_url }})
-- [SMT2020 발표 대본 (MD)]({{ '/assets/files/04_smt2020_script.md' | relative_url }})
-- [SMT2020 데이터·논문·프로젝트 후보 쉬운 설명 (MD)]({{ '/assets/files/04_smt2020_guide.md' | relative_url }})
-
 **논문 (원문 링크)**
 1. [Kopp 외 (2020, WSC)](https://informs-sim.org/wsc20papers/194.pdf)
 2. [Leißau·Laroque (2023, WSC)](https://informs-sim.org/wsc23papers/170.pdf)
