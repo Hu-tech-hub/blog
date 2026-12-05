@@ -147,5 +147,5 @@ AI 모델 없이 **사출 압력 하나로 불량의 절반 이상**을 거의 �
 - [KAMP 주조 공정최적화 데이터셋과 가이드북](https://www.kamp-ai.kr/aidataDetail?DATASET_SEQ=53)
 
 **데이터 출처**
-- 중소벤처기업부, Korea AI Manufacturing Platform(KAMP), 주조 품질보증 AI 데이터셋, [제공기관(수행기관)], [데이터셋등록일], https://www.kamp-ai.kr/aidataDetail?DATASET_SEQ=55
-- 중소벤처기업부, Korea AI Manufacturing Platform(KAMP), 주조 공정최적화 AI 데이터셋, [제공기관(수행기관)], [데이터셋등록일], https://www.kamp-ai.kr/aidataDetail?DATASET_SEQ=53
+- 중소벤처기업부, Korea AI Manufacturing Platform(KAMP), 주조 품질보증 AI 데이터셋, 스마트제조혁신추진단, 2022.12.23, https://www.kamp-ai.kr/aidataDetail?DATASET_SEQ=55
+- 중소벤처기업부, Korea AI Manufacturing Platform(KAMP), 주조 공정최적화 AI 데이터셋, 스마트제조혁신추진단, 2022.12.23, https://www.kamp-ai.kr/aidataDetail?DATASET_SEQ=53

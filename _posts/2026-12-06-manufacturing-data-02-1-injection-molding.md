@@ -119,4 +119,4 @@ PR-AUC의 무작위 수준(평가 데이터의 불량 비율)은 A~D 0.014, E 0.
 - [KAMP 사출성형기 데이터셋과 가이드북](https://www.kamp-ai.kr/aidataDetail?DATASET_SEQ=4)
 
 **데이터 출처**
-중소벤처기업부, Korea AI Manufacturing Platform(KAMP), 사출성형기 AI 데이터셋, [제공기관(수행기관)], [데이터셋등록일], https://www.kamp-ai.kr/aidataDetail?DATASET_SEQ=4
+중소벤처기업부, Korea AI Manufacturing Platform(KAMP), 사출성형기 AI 데이터셋, KAIST, 2020.12.14, https://www.kamp-ai.kr/aidataDetail?DATASET_SEQ=4
