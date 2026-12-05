@@ -121,6 +121,9 @@ SMT2020은 **이산사건 시뮬레이션**에 쓰는 데이터입니다. 공장
 
 ## 참고 자료
 
+- [SMT2020 발표 자료 (PDF)]({{ '/assets/files/04_smt2020_slides.pdf' | relative_url }})
+- [제품 3 공정 흐름도 (HTML)]({{ '/assets/files/04_smt2020_product3_flow.html' | relative_url }})
+- [SMT2020 데이터·논문·프로젝트 후보 쉬운 설명 (MD)]({{ '/assets/files/04_smt2020_guide.md' | relative_url }})
 - [SMT2020 다운로드 페이지](https://p2schedgen.fernuni-hagen.de/index.php/downloads/simulation)
 
 **데이터 출처**
