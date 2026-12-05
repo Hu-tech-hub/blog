@@ -13,3 +13,13 @@
 bundle install
 bundle exec jekyll s
 ```
+
+## 카테고리
+
+| 카테고리 | 내용 | 템플릿 |
+|---|---|---|
+| 스마트팩토리 | HINT 교육에서 배운 내용 정리 | `_templates/smart-factory.md` |
+| 전기기사 | 전기기사 내용 리뷰 | `_templates/electrical-engineer.md` |
+| 프로젝트 | 프로젝트 정리 | `_templates/project.md` |
+
+카테고리는 글의 `categories`에 적으면 자동으로 생깁니다. 글이 하나도 없는 카테고리는 사이트에 보이지 않습니다.
