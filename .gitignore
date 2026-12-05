@@ -30,3 +30,6 @@ assets/js/dist
 *~
 .DS_Store
 Thumbs.db
+
+# 로컬 작업 자료 (GitHub에 올리지 않음)
+drafts-assets/
