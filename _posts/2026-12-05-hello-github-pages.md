@@ -5,7 +5,7 @@ categories: [Blog]
 tags: [github-pages, jekyll]
 ---
 
-티스토리에서 GitHub Pages로 블로그를 옮겼습니다. 이전 글은 [티스토리](https://yeobi0106.tistory.com/)에 있습니다.
+티스토리에서 GitHub Pages로 블로그를 옮겼습니다.
 
 ## 옮긴 이유
 

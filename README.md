@@ -1,4 +1,4 @@
-# 김상엽의 개발 블로그
+# 생산기술 공부 기록
 
 - 주소: https://hu-tech-hub.github.io/blog/
 - 테마: [Chirpy](https://github.com/cotes2020/jekyll-theme-chirpy)

@@ -14,12 +14,12 @@ timezone: Asia/Seoul
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
-title: 김상엽의 개발 블로그
+title: 생산기술 공부 기록
 
-tagline: 영상처리 · 센서 데이터 · 장치 제어
+tagline: 생산기술 직무 준비 기록
 
 description: >- # used by seo meta and the atom feed
-  영상처리와 센서 데이터, 장치 제어를 다루며 배운 것을 기록합니다.
+  생산기술 직무를 위해 공부한 내용을 정리합니다.
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
@@ -34,13 +34,12 @@ twitter:
 social:
   # Change to your full name.
   # It will be displayed as the default author of the posts and the copyright owner in the Footer
-  name: 김상엽
+  name: Hu-tech-hub
   email: # 공개할 이메일이 있으면 입력
   fediverse_handle: # fill in your fediverse handle. E.g. "@username@domain.com"
   links:
     # The first element serves as the copyright owner's link
     - https://github.com/Hu-tech-hub
-    - https://hu-tech-hub.github.io
     # Uncomment below to add more social links
     # - https://www.facebook.com/username
     # - https://www.linkedin.com/in/username
