@@ -131,6 +131,11 @@ AI Hub의 일부 데이터는 표 합계와 총수가 다르거나, 라이선스
 
 ---
 
+## 참고 자료
+
+- [킥오프 발표 자료 (PPTX)]({{ '/assets/files/01_kickoff.pptx' | relative_url }})
+- [공개 제조 데이터 조사 정리 (MD)]({{ '/assets/files/01_public_manufacturing_data.md' | relative_url }})
+- Martínez-Plumed et al., "CRISP-DM Twenty Years Later: From Data Mining Processes to Data Science Trajectories", IEEE TKDE 33(8), 3048–3061, 2021
+
 **데이터 출처 표기 (KAMP 양식)**
-이후 글에서 사용하는 KAMP 데이터는 다음 양식으로 출처를 표기합니다.
 `중소벤처기업부, Korea AI Manufacturing Platform(KAMP), 제조AI데이터셋 제목, 제공기관(수행기관), 데이터셋등록일, KAMP URL`

@@ -130,14 +130,21 @@ tags: [제조데이터, 생산기술, SMT2020, CQT, 디스패칭, 설비증설, 
 
 ---
 
-**참고 문헌**
-- Kopp, D. et al. (2020). Winter Simulation Conference.
-- Leißau, M., Laroque, C. (2023). Winter Simulation Conference.
-- Tassel, P. et al. (2023). arXiv.
-- Leißau, M., Laroque, C. (2024). Winter Simulation Conference.
-- Andelfinger, P. et al. (2025). Capacity planning. arXiv.
-- Stöckermann, P. et al. (2025). arXiv.
-- Andelfinger, P. et al. Breakdown sensitivity. Winter Simulation Conference.
+## 참고 자료
+
+**직접 만든 자료**
+- [SMT2020 발표 자료 (PDF)]({{ '/assets/files/04_smt2020_slides.pdf' | relative_url }})
+- [SMT2020 발표 대본 (MD)]({{ '/assets/files/04_smt2020_script.md' | relative_url }})
+- [SMT2020 데이터·논문·프로젝트 후보 쉬운 설명 (MD)]({{ '/assets/files/04_smt2020_guide.md' | relative_url }})
+
+**논문 (원문 링크)**
+1. [Kopp 외 (2020, WSC)](https://informs-sim.org/wsc20papers/194.pdf)
+2. [Leißau·Laroque (2023, WSC)](https://informs-sim.org/wsc23papers/170.pdf)
+3. [Tassel 외 (2023)](https://arxiv.org/abs/2302.07162)
+4. [Leißau·Laroque (2024, WSC)](https://informs-sim.org/wsc24papers/inv107.pdf)
+5. [Andelfinger 외 (2025, 생산능력)](https://arxiv.org/abs/2509.15767)
+6. [Stöckermann 외 (2025)](https://arxiv.org/abs/2505.11135)
+7. [Andelfinger 외 (고장 민감도, WSC)](https://www.informs-sim.org/wsc25papers/inv153.pdf)
 
 **데이터 출처**
 SMT2020 Semiconductor Manufacturing Testbed, FernUniversität in Hagen
