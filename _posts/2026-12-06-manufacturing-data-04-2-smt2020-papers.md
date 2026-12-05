@@ -41,7 +41,7 @@ tags: [제조데이터, 생산기술, SMT2020, CQT, 디스패칭, 설비증설, 
 | QTCR | 9.4% | 37.5일 |
 | QTS | 9.3% | 37.7일 |
 
-![Kopp 외(2020)의 디스패칭 규칙별 결과]({{ '/assets/img/posts/manufacturing-data/p42-kopp-results.png' | relative_url }}){: w="800" }
+![Kopp 외(2020)의 디스패칭 규칙별 결과](/assets/img/posts/manufacturing-data/p42-kopp-results.png){: w="800" }
 _위 표를 그림으로 옮겼다. QTCR·QTS는 CQT 위반율을 17.5%에서 9.4%·9.3%로 줄였고, 일반 로트 사이클타임은 37.5~37.7일로 비슷했다_
 
 **위반율은 거의 절반으로 줄었는데 일반 로트의 사이클타임은 거의 그대로**였습니다. 급한 로트를 챙겨도 다른 로트의 손해가 크지 않을 수 있다는 근거입니다.
@@ -78,7 +78,7 @@ _위 표를 그림으로 옮겼다. QTCR·QTS는 CQT 위반율을 17.5%에서 9.
 - **대기시간 P95:** 평균은 오래 기다린 소수의 로트를 가립니다. P95는 100개 중 95번째로 오래 기다린 값이라, 급한 로트를 우선했을 때 **계속 밀려나는 일반 로트**를 잡아내기 좋습니다.
 - **시간가중 재공:** 재공을 몇 번 세서 평균을 내면 잠깐 많았던 순간과 오래 많았던 순간이 같게 취급됩니다. 예를 들어 10분 동안 3개, 50분 동안 1개였다면 (3×10 + 1×50) ÷ 60 ≈ **1.33 lot**입니다.
 
-![대기시간 P95와 시간가중 재공]({{ '/assets/img/posts/manufacturing-data/smt2020-p95-wip.png' | relative_url }}){: w="800" }
+![대기시간 P95와 시간가중 재공](/assets/img/posts/manufacturing-data/smt2020-p95-wip.png){: w="800" }
 _왼쪽: 평균이 가리는 오래 기다린 로트를 P95로 본다. 오른쪽: 머문 시간까지 반영해 재공을 평균 낸다_
 
 ## 3. 프로젝트 후보 ②: 도구형
@@ -114,7 +114,7 @@ _왼쪽: 평균이 가리는 오래 기다린 로트를 P95로 본다. 오른쪽
 
 성능이 **노광 시작 시각을 얼마나 정확히 예측하느냐**에 달려 있다는 점이 위험 요소입니다.
 
-![도구형 후보 세 가지의 입력·처리·출력]({{ '/assets/img/posts/manufacturing-data/smt2020-tool-ipo.png' | relative_url }}){: w="800" }
+![도구형 후보 세 가지의 입력·처리·출력](/assets/img/posts/manufacturing-data/smt2020-tool-ipo.png){: w="800" }
 _도구형 후보 A~C의 입력 → 처리 → 출력과 비교 기준안, KPI_
 
 ### 같은 CQT 구간, 손대는 위치는 두 곳
@@ -124,7 +124,7 @@ _도구형 후보 A~C의 입력 → 처리 → 출력과 비교 기준안, KPI_
 - **실험형 A는 노광 앞:** 이미 줄 선 로트의 순서를 바꾼다. (오븐 앞 줄 순서 바꾸기)
 - **도구형 B는 식각 앞:** 타이머가 돌기 전에 투입 자체를 늦춘다. (새 반죽을 아예 안 만들기)
 
-![같은 CQT 구간에서 개입하는 두 위치]({{ '/assets/img/posts/manufacturing-data/smt2020-two-intervention-points.png' | relative_url }}){: w="800" }
+![같은 CQT 구간에서 개입하는 두 위치](/assets/img/posts/manufacturing-data/smt2020-two-intervention-points.png){: w="800" }
 _실험형 A는 노광 앞에서 줄 순서를 바꾸고, 도구형 B는 식각 앞에서 투입 자체를 늦춘다_
 
 ## 4. 도구는 무엇으로
@@ -132,7 +132,7 @@ _실험형 A는 노광 앞에서 줄 순서를 바꾸고, 도구형 B는 식각 
 - **Python:** 엑셀의 열과 단위를 검증하고, 시뮬레이션 입력을 만들고, 시드를 바꿔 반복 실행하며 KPI를 집계합니다.
 - **시뮬레이션 엔진:** **PySCFabSim**(Python 공개 팹 시뮬레이터, 논문 7에서 사용)과 **Plant Simulation**을 함께 쓰기로 했습니다. Plant Simulation은 흐름을 화면으로 보여 주기 좋아서 설명에 유리합니다. 다만 학생판은 객체 수가 80개로 제한된다고 알려져 있어, 대표 구간만 만들 계획입니다.
 
-![도구 구성]({{ '/assets/img/posts/manufacturing-data/p42-tools.png' | relative_url }}){: w="800" }
+![도구 구성](/assets/img/posts/manufacturing-data/p42-tools.png){: w="800" }
 _Python으로 입력 검증·반복 실행·KPI 집계를 하고, PySCFabSim과 Plant Simulation을 함께 쓴다_
 
 ## 5. 정리
@@ -143,7 +143,7 @@ _Python으로 입력 검증·반복 실행·KPI 집계를 하고, PySCFabSim과 
 - **후보:** 규칙을 비교하는 **실험형** A~D와, 의사결정을 돕는 **도구형** A~C.
 - **공통 원칙:** 반드시 기준안과 비교하고, 주 KPI와 부작용 지표를 함께 잰다.
 
-![이번 글 정리]({{ '/assets/img/posts/manufacturing-data/p42-summary.png' | relative_url }}){: w="800" }
+![이번 글 정리](/assets/img/posts/manufacturing-data/p42-summary.png){: w="800" }
 _데이터 → 핵심 구간 → 선행 연구 → 후보 순으로 정리했다. 모든 후보는 기준안과 비교한다_
 
 ---

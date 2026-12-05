@@ -24,7 +24,7 @@ tags: [제조데이터, 생산기술, SMT2020, 반도체, 웨이퍼팹, CQT, 이
 | **습식 식각** | 화학 용액에 담가 필요 없는 막을 녹여 없애는 공정 |
 | **노광** | 빛을 쬐어 회로 무늬를 찍는 공정. 가장 비싸고 바쁜 설비 중 하나 |
 
-![웨이퍼, 로트, 대기열, 설비 그룹]({{ '/assets/img/posts/manufacturing-data/p41-fab-basics.png' | relative_url }}){: w="800" }
+![웨이퍼, 로트, 대기열, 설비 그룹](/assets/img/posts/manufacturing-data/p41-fab-basics.png){: w="800" }
 _25장 묶음인 로트가 설비 그룹 앞에 줄을 서고, 설비가 비면 디스패칭 규칙이 다음 로트를 고른다_
 
 ## 2. CQT: 공정 사이의 제한 시간
@@ -39,7 +39,7 @@ _25장 묶음인 로트가 설비 그룹 앞에 줄을 서고, 설비가 비면 
 
 **CQT 위반율** = 제한 시간을 넘긴 건수 ÷ 평가 대상 건수. 시뮬레이션에서는 판정을 정확히 해야 합니다. 딱 120분일 때 준수인지 위반인지도 미리 정해 둬야 합니다.
 
-![CQT 준수와 위반 예시]({{ '/assets/img/posts/manufacturing-data/smt2020-cqt.png' | relative_url }}){: w="800" }
+![CQT 준수와 위반 예시](/assets/img/posts/manufacturing-data/smt2020-cqt.png){: w="800" }
 _제한 시간이 120분일 때 95분에 시작한 로트 A는 준수, 140분에 시작한 로트 B는 위반이다_
 
 ## 3. 성과를 재는 지표 (KPI)
@@ -53,7 +53,7 @@ _제한 시간이 120분일 때 95분에 시작한 로트 A는 준수, 140분에
 | 대기시간 P95 | 대기시간을 짧은 순으로 세웠을 때 95번째 백분위. "거의 최악의 경우" | 짧을수록 |
 | 납기 준수율 | 납기 안에 끝낸 로트의 비율 | 높을수록 |
 
-![KPI 여섯 개와 트레이드오프]({{ '/assets/img/posts/manufacturing-data/p41-kpi.png' | relative_url }}){: w="800" }
+![KPI 여섯 개와 트레이드오프](/assets/img/posts/manufacturing-data/p41-kpi.png){: w="800" }
 _KPI마다 좋은 방향이 다르고, CQT 위반을 줄이려 투입을 늦추면 처리량이 줄 수 있다_
 
 기억할 점은 **한 지표를 좋게 하면 다른 지표가 나빠지는 경우가 많다**는 것입니다. CQT 위반을 줄이려고 투입을 늦추면 생산량이 줄 수 있습니다. 그래서 주 KPI와, 대신 나빠질 수 있는 부작용 지표를 항상 함께 봐야 합니다.
@@ -64,7 +64,7 @@ SMT2020은 **이산사건 시뮬레이션**에 쓰는 데이터입니다. 공장
 
 이산사건 시뮬레이션은 이 사건들을 시간 순서대로 하나씩 처리합니다. 사건과 사건 사이의 시간은 건너뛰기 때문에 공장 1년치 운영도 빠르게 돌려 볼 수 있습니다.
 
-![이산사건 시뮬레이션의 개념]({{ '/assets/img/posts/manufacturing-data/smt2020-des.png' | relative_url }}){: w="800" }
+![이산사건 시뮬레이션의 개념](/assets/img/posts/manufacturing-data/smt2020-des.png){: w="800" }
 _사건과 사건 사이의 시간은 건너뛰기 때문에 공장 1년치 운영도 빠르게 돌려 볼 수 있다_
 
 ## 5. SMT2020 데이터 구조
@@ -89,7 +89,7 @@ _사건과 사건 사이의 시간은 건너뛰기 때문에 공장 1년치 운�
 | `Breakdown`, `PM` | 고장(MTTF·MTTR)과 계획 정비 간격·정지 시간 | |
 | `Setups`, `Transport` | 레시피 전환 시간, 공정 간 이송 시간 | |
 
-![LVHM 워크북의 시트 연결]({{ '/assets/img/posts/manufacturing-data/smt2020-workbook-links.png' | relative_url }}){: w="800" }
+![LVHM 워크북의 시트 연결](/assets/img/posts/manufacturing-data/smt2020-workbook-links.png){: w="800" }
 _Lotrelease → Route → Toolgroups → Breakdown·PM 순으로 시트가 열쇠 열로 연결된다_
 
 ## 6. 제품 3의 공정 흐름: 재진입
@@ -102,7 +102,7 @@ _Lotrelease → Route → Toolgroups → Breakdown·PM 순으로 시트가 열�
 
 378번 공정부터는 설비 그룹 이름이 `_FE_`에서 `_BE_`로 바뀝니다. FE는 트랜지스터를 만드는 전공정, BE는 트랜지스터를 잇는 배선을 만드는 후공정입니다.
 
-![제품 3의 영역별 방문 횟수]({{ '/assets/img/posts/manufacturing-data/smt2020-product3-flow.png' | relative_url }}){: w="800" }
+![제품 3의 영역별 방문 횟수](/assets/img/posts/manufacturing-data/smt2020-product3-flow.png){: w="800" }
 _제품 3은 583개 공정 동안 습식·포토 영역을 반복해서 다시 방문한다(재진입 흐름)_
 
 ## 7. 실제 데이터의 CQT 구간 하나 따라가기
@@ -118,7 +118,7 @@ _제품 3은 583개 공정 동안 습식·포토 영역을 반복해서 다시 �
 
 투입은 25장짜리 로트를 258.46분(약 4시간 18분)마다 하나씩 넣습니다. 제품 3 경로 전체에는 1시간부터 24시간까지 CQT 구간이 41개 있습니다.
 
-![제품 3의 30번 → 31번 CQT 구간]({{ '/assets/img/posts/manufacturing-data/smt2020-cqt-30-31.png' | relative_url }}){: w="800" }
+![제품 3의 30번 → 31번 CQT 구간](/assets/img/posts/manufacturing-data/smt2020-cqt-30-31.png){: w="800" }
 _30번 습식 식각이 끝나고 120분 안에 31번 노광을 시작해야 하지만, 노광 설비는 CQT가 없는 작업과 함께 쓰인다_
 
 ### 모델이 너무 클 때: 축소 모델
@@ -136,7 +136,7 @@ _30번 습식 식각이 끝나고 120분 안에 31번 노광을 시작해야 하
 |---|---|
 | 가공 시간, 이송 시간, 설비 대수, 고장·정비 간격 | CQT 위반율, 가동률, 대기시간, 처리량, 재공 |
 
-![입력값과 결과값]({{ '/assets/img/posts/manufacturing-data/p41-input-output.png' | relative_url }}){: w="800" }
+![입력값과 결과값](/assets/img/posts/manufacturing-data/p41-input-output.png){: w="800" }
 _엑셀의 입력값으로 시뮬레이션을 돌리고, 결과값은 실행 로그에서 직접 계산한다_
 
 결과값은 엑셀에 없습니다. 모델을 돌린 뒤 실행 기록(로그)으로 직접 계산해야 합니다.

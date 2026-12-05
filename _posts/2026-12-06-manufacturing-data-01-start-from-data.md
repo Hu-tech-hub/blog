@@ -15,7 +15,7 @@ tags: [제조데이터, 생산기술, KAMP, AIHub, 공개데이터, CRISP-DM, DS
 
 그래서 "무엇을 만들까"를 먼저 정하지 않았습니다. **데이터를 먼저 넓게 보고, 거기서 주제를 좁혀 가기로** 했습니다. 이 글은 그 첫 미팅(킥오프)과, 그 뒤 공개 제조 데이터를 찾으며 정리한 내용을 담았습니다.
 
-![왜 지금 시작하나]({{ '/assets/img/posts/manufacturing-data/kickoff-why-now.png' | relative_url }}){: w="800" }
+![왜 지금 시작하나](/assets/img/posts/manufacturing-data/kickoff-why-now.png){: w="800" }
 _킥오프에서 정리한 출발점: 배운 것은 많고 경험은 부족, 가능한 것과 한계를 모름, 수업과 병행해 바로 활용_
 
 ## 1. 상향식(데이터 주도) 접근
@@ -31,7 +31,7 @@ _킥오프에서 정리한 출발점: 배운 것은 많고 경험은 부족, 가
 | ③ 누구의 어떤 문제인지 확인 | 현장에서 실제로 의미 있는 문제인지 |
 | ④ 주제 좁히기 | 위 내용을 바탕으로 주제를 정한다 |
 
-![데이터에서 출발해 주제를 좁히는 상향식 접근]({{ '/assets/img/posts/manufacturing-data/kickoff-bottom-up.png' | relative_url }}){: w="800" }
+![데이터에서 출발해 주제를 좁히는 상향식 접근](/assets/img/posts/manufacturing-data/kickoff-bottom-up.png){: w="800" }
 _데이터를 넓게 보고 → 가능성과 제한을 파악하고 → 누구의 문제인지 확인한 뒤 주제를 좁힌다_
 
 ### 참고한 방법: DST (Data Science Trajectories)
@@ -49,7 +49,7 @@ DST의 핵심은 이 순서가 프로젝트마다 달라도 된다는 점입니�
 
 > 출처: Martínez-Plumed et al., "CRISP-DM Twenty Years Later: From Data Mining Processes to Data Science Trajectories", IEEE TKDE 33(8), 3048–3061, 2021
 
-![DST 기반 진행 순서]({{ '/assets/img/posts/manufacturing-data/kickoff-dst.png' | relative_url }}){: w="800" }
+![DST 기반 진행 순서](/assets/img/posts/manufacturing-data/kickoff-dst.png){: w="800" }
 _DST를 참고한 진행 순서. 막히면 다시 데이터 탐색으로 돌아간다_
 
 ## 2. 미팅 운영 규칙
@@ -60,7 +60,7 @@ _DST를 참고한 진행 순서. 막히면 다시 데이터 탐색으로 돌아�
 - **정리 시간에 남길 것:** 확인한 것, 막힌 것, 모르는 것, 그리고 다음 숙제(누가·무엇을·언제까지)
 - **발표 자료:** 간단한 PPT면 충분하다. 완벽할 필요 없다.
 
-![40분 미팅 시간표]({{ '/assets/img/posts/manufacturing-data/p1-meeting-timeline.png' | relative_url }}){: w="800" }
+![40분 미팅 시간표](/assets/img/posts/manufacturing-data/p1-meeting-timeline.png){: w="800" }
 _발표 6~7분과 질의응답을 합쳐 1인 10분, 마지막 10분은 확인한 것·막힌 것·모르는 것·다음 숙제를 정리한다_
 
 그리고 첫 숙제는 두 가지였습니다.
@@ -103,7 +103,7 @@ _발표 6~7분과 질의응답을 합쳐 1인 10분, 마지막 10분은 확인�
 
 영어로 찾을 때는 `defect detection`, `predictive maintenance`, `tool wear`, `injection molding`, `die casting`, `process monitoring` 같은 검색어가 유용했습니다.
 
-![공개 제조 데이터를 찾은 곳]({{ '/assets/img/posts/manufacturing-data/p1-data-sources.png' | relative_url }}){: w="800" }
+![공개 제조 데이터를 찾은 곳](/assets/img/posts/manufacturing-data/p1-data-sources.png){: w="800" }
 _국내는 공정 전용 데이터가 있는 KAMP, 해외는 분야별 목록인 awesome-industrial-datasets부터 보았다_
 
 ### KAMP가 특히 유용했던 이유
@@ -128,7 +128,7 @@ _국내는 공정 전용 데이터가 있는 KAMP, 해외는 분야별 목록인
 
 KAMP 사출성형기(4번) 상세 페이지에는 데이터가 886,227개라고 적혀 있습니다. 그런데 실제로 학습에 쓰는 라벨 파일 `labeled_data.csv`는 **7,996행**이었습니다. 나중에 확인해 보니 886,227은 원본과 가공 파일을 합친 **CSV 8개의 행 수 합계**였습니다. 서로 다른 생산 기록이 88만 건이라는 뜻이 아니었습니다. 행×열(셀 수)을 "개수"로 적은 데이터도 많았습니다. **학습 표본 수는 직접 행 수를 세서 확인해야** 합니다.
 
-![페이지 표기와 실제 행 수]({{ '/assets/img/posts/manufacturing-data/p1-row-count.png' | relative_url }}){: w="800" }
+![페이지 표기와 실제 행 수](/assets/img/posts/manufacturing-data/p1-row-count.png){: w="800" }
 _상세 페이지의 886,227은 CSV 8개의 행 수 합계였고, 학습에 쓰는 라벨 파일은 7,996행이었다_
 
 **② 이용 조건을 확인할 것**
@@ -145,7 +145,7 @@ AI Hub의 일부 데이터는 표 합계와 총수가 다르거나, 라이선스
 
 첫 미팅과 숙제로 얻은 결과는 "주제"가 아니라 **"후보 데이터와 그 한계를 적은 목록"**이었습니다. 이 목록에서 사출성형(KAMP 4번), 주조 품질보증(55번), 주조 공정최적화(53번)를 골라 직접 열어 보기로 했습니다.
 
-![후보 데이터 좁히기]({{ '/assets/img/posts/manufacturing-data/p1-shortlist.png' | relative_url }}){: w="800" }
+![후보 데이터 좁히기](/assets/img/posts/manufacturing-data/p1-shortlist.png){: w="800" }
 _KAMP 50개 중 공정 데이터 5개를 표로 정리하고, 그중 3개를 직접 열어 보기로 했다_
 
 그리고 직접 열어 보니, 가이드북이 보고한 높은 성능이 생각과 많이 달랐습니다. 그 이야기는 다음 글에서 이어집니다.
