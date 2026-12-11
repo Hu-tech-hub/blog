@@ -1,7 +1,7 @@
 ---
 title: "[제조 데이터 프로젝트 3] Plant Simulation에 넣을 생산 흐름 데이터를 찾아서"
 date: 2026-12-06 01:30:00 +0900
-categories: [프로젝트, 제조 데이터 분석]
+categories: [제조 AI 프로젝트, 설비 증설안 추천기]
 tags: [제조데이터, 생산기술, PlantSimulation, 생산시뮬레이션, 이산사건시뮬레이션, 공개데이터, 이벤트로그, SMT2020]
 ---
 
